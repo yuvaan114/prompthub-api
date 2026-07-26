@@ -1,0 +1,18 @@
+# ---- Core API (Day 1) ----
+fastapi[all]==0.111.0          # web framework (includes uvicorn, pydantic, etc.)
+sqlalchemy==2.0.30             # ORM for talking to Postgres
+psycopg2-binary==2.9.9         # Postgres driver SQLAlchemy uses under the hood
+pydantic-settings==2.3.4       # load config from environment variables (.env)
+
+# ---- Auth (Day 2) ----
+passlib[bcrypt]==1.7.4         # password hashing
+bcrypt==4.0.1                  # pinned: passlib 1.7.4 is incompatible with bcrypt 5.x
+python-jose[cryptography]==3.3.0  # create/verify JWT tokens
+python-multipart==0.0.9        # needed for OAuth2 login form data
+
+# ---- Migrations (Day 4) ----
+alembic==1.13.1                # database migration tool
+
+# ---- Testing (Day 5) ----
+pytest==8.2.2
+httpx==0.27.0                  # used by FastAPI's TestClient
